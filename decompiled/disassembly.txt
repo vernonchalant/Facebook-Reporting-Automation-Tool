@@ -1,0 +1,907 @@
+--- <module> (argcount=0) ---
+names: ('selenium', 'webdriver', 'selenium.webdriver.common.by', 'By', 'selenium.webdriver.support.ui', 'WebDriverWait', 'selenium.webdriver.support', 'expected_conditions', 'EC', 'selenium.webdriver.chrome.options', 'Options', 'termcolor', 'colored', 'time', 'sys', 'random', 'base64', 'animate_text', 'enhanced_banner', 'hacker_symbol_rain', 'obfuscate_email', 'get_report_count', 'create_driver', 'login', 'detect_and_report', 'translate_to_arabic', 'handle_submit_or_done', 'report_structure', 'setup_proxy_rotation', 'get_random_proxy', 'SmartDelay', 'SessionManager', 'handle_facebook_errors', 'randomize_browser_fingerprint', 'choose_report_type', 'choose_sub_option', 'load_urls_and_accounts', 'execute_reports', 'loading_animation', 'rainbow_text', 'show_success', 'show_error', 'show_info', 'fancy_progress_bar', 'show_stats', '__name__')
+varnames: ()
+consts types: ['int', 'tuple', 'tuple', 'tuple', 'tuple', 'tuple', 'tuple', 'NoneType', 'code', 'code', 'code', 'code', 'code', 'code', 'code', 'code', 'code', 'code', 'tuple', 'str']
+CALL                 
+CALL_FUNCTION_EX     
+disassembly error: tuple index out of range
+  --- animate_text (argcount=3) ---
+  names: ('sys', 'stdout', 'write', 'colored', 'flush', 'time', 'sleep', 'print')
+  varnames: ('text', 'color', 'delay', 'char')
+  consts types: ['str', 'NoneType']
+  CALL                 
+  CACHE                
+  STORE_ATTR           colored
+  CACHE                
+  disassembly error: tuple index out of range
+  --- enhanced_banner (argcount=0) ---
+  names: ('animate_text', 'print')
+  varnames: ('banner', 'border')
+  consts types: ['str', 'str', 'str', 'str', 'str', 'str', 'float', 'tuple', 'NoneType']
+  CALL                 
+  STORE_ATTR           print
+  CACHE                
+  LOAD_FAST_AND_CLEAR  border
+  disassembly error: tuple index out of range
+  --- hacker_symbol_rain (argcount=3) ---
+  names: ('range', 'random', 'randint', 'join', 'choice', 'sys', 'stdout', 'write', 'colored', 'flush', 'time', 'sleep')
+  varnames: ('rows', 'width', 'delay', 'colors', '_', 'line', 'color')
+  consts types: ['str', 'tuple', 'tuple', 'str', 'int', 'int', 'str', 'code', 'str', 'NoneType']
+  LOAD_SMALL_INT       
+  CALL                 
+  SET_UPDATE           
+  BUILD_MAP            
+  LOAD_DEREF           delay
+  LOAD_COMMON_CONSTANT NotImplementedError
+  STORE_ATTR           join
+  CACHE                
+  LOAD_FAST_AND_CLEAR  rows
+  CALL_INTRINSIC_1     INTRINSIC_PRINT
+  CACHE                
+  CACHE                
+  CACHE                
+  GET_YIELD_FROM_ITER  
+  disassembly error: tuple index out of range
+    --- <genexpr> (argcount=1) ---
+    names: ('random', 'choice')
+    varnames: ('.0', '_')
+    consts types: ['NoneType']
+    DELETE_DEREF         _
+    RETURN_VALUE         
+    PUSH_EXC_INFO        
+    CALL                 
+    STORE_ATTR           choice
+    CACHE                
+    disassembly error: tuple index out of range
+  --- obfuscate_email (argcount=1) ---
+  names: ('base64', 'b64encode', 'encode', 'decode')
+  varnames: ('email', 'encoded')
+  consts types: ['str', 'str', 'NoneType', 'int', 'str', 'int', 'str']
+  CALL                 
+  CACHE                
+  CACHE                
+  LOAD_CONST           None
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  RETURN_GENERATOR     
+  LOAD_FAST_AND_CLEAR  email
+  LOAD_CONST           -4
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CALL_INTRINSIC_1     INTRINSIC_1_INVALID
+  CACHE                
+  CACHE                
+  CACHE                
+  CALL_INTRINSIC_1     INTRINSIC_PRINT
+  CACHE                
+  CACHE                
+  CACHE                
+  disassembly error: tuple index out of range
+  --- get_report_count (argcount=0) ---
+  names: ('int', 'input', 'colored', 'animate_text', 'print', 'ValueError')
+  varnames: ('count',)
+  consts types: ['str', 'str', 'str', 'int', 'str', 'str', 'str', 'str', 'str', 'str']
+  CALL                 
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  LOAD_FROM_DICT_OR_GLOBALS animate_text
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  LOAD_FROM_DICT_OR_GLOBALS ValueError
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  disassembly error: tuple index out of range
+  --- create_driver (argcount=1) ---
+  names: ('Options', 'add_experimental_option', 'add_argument', 'random', 'choice', 'setup_proxy_rotation', 'get_random_proxy', 'webdriver', 'Chrome')
+  varnames: ('user_agent', 'chrome_options', 'prefs', 'user_agents', 'proxies', 'proxy')
+  consts types: ['str', 'str', 'int', 'str', 'str', 'str', 'str', 'str', 'bool', 'tuple', 'str', 'str', 'str', 'str', 'str', 'str', 'tuple']
+  CALL                 
+  CACHE                
+  CACHE                
+  CALL_INTRINSIC_1     INTRINSIC_1_INVALID
+  CACHE                
+  CACHE                
+  CACHE                
+  STORE_ATTR           add_experimental_option
+  LOAD_FAST_AND_CLEAR  chrome_options
+  LOAD_CONST           'prefs'
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  LOAD_DEREF           user_agents
+  LOAD_FAST_AND_CLEAR  prefs
+  CALL_INTRINSIC_1     INTRINSIC_IMPORT_STAR
+  CACHE                
+  CACHE                
+  CACHE                
+  PUSH_EXC_INFO        
+  LOAD_FAST_AND_CLEAR  chrome_options
+  LOAD_CONST           'excludeSwitches'
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  LOAD_DEREF           proxies
+  CALL_INTRINSIC_1     INTRINSIC_PRINT
+  CACHE                
+  CACHE                
+  CACHE                
+  PUSH_EXC_INFO        
+  LOAD_FAST_AND_CLEAR  chrome_options
+  LOAD_CONST           'prefs'
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  LOAD_DEREF           proxy
+  disassembly error: tuple index out of range
+  --- login (argcount=3) ---
+  names: ('obfuscate_email', 'animate_text', 'get', 'WebDriverWait', 'until', 'EC', 'element_to_be_clickable', 'By', 'ID', 'send_keys', 'NAME', 'click', 'time', 'sleep', 'current_url', 'Exception')
+  varnames: ('driver', 'email', 'password', 'obfuscated_email')
+  consts types: ['str', 'str', 'str', 'str', 'int', 'str', 'str', 'str', 'int', 'str', 'str', 'NoneType']
+  CALL                 
+  CACHE                
+  CACHE                
+  LOAD_FAST_AND_CLEAR  email
+  CALL_INTRINSIC_1     INTRINSIC_PRINT
+  CACHE                
+  CACHE                
+  CACHE                
+  STORE_ATTR           WebDriverWait
+  CACHE                
+  LOAD_DEREF           email
+  LOAD_FAST_AND_CLEAR  obfuscated_email
+  GET_AITER            
+  BUILD_TUPLE          
+  LOAD_DEREF           password
+  CALL_INTRINSIC_1     INTRINSIC_IMPORT_STAR
+  CACHE                
+  CACHE                
+  CACHE                
+  PUSH_EXC_INFO        
+  LOAD_FAST_AND_CLEAR  driver
+  LOAD_CONST           'email'
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  LOAD_DEREF           obfuscated_email
+  CALL_INTRINSIC_1     INTRINSIC_PRINT
+  CACHE                
+  CACHE                
+  CACHE                
+  PUSH_EXC_INFO        
+  LOAD_FROM_DICT_OR_GLOBALS By
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  LOAD_FAST_AND_CLEAR  driver
+  disassembly error: tuple index out of range
+  --- detect_and_report (argcount=5) ---
+  names: ('range', 'get', 'time', 'sleep', 'animate_text', 'By', 'CSS_SELECTOR', 'XPATH', 'WebDriverWait', 'until', 'EC', 'element_to_be_clickable', 'click', 'CLASS_NAME', 'Exception', 'str', 'translate_to_arabic', 'handle_submit_or_done')
+  varnames: ('driver', 'account_url', 'report_type', 'sub_option', 'report_count', '_', 'menu_patterns', 'menu_found', 'by_type', 'pattern', 'menu_button', 'class_patterns', 'class_name', 'e', 'report_patterns', 'report_found', 'report_button', 'type_patterns', 'type_found', 'type_button', 'sub_option_patterns', 'sub_option_found', 'sub_option_button')
+  consts types: ['str', 'int', 'str', 'str', 'str', 'str', 'str', 'str', 'str', 'str', 'str', 'str', 'str', 'str', 'str', 'str', 'str', 'str', 'bool', 'bool']
+  CALL                 
+  CACHE                
+  CACHE                
+  LOAD_FAST_AND_CLEAR  report_count
+  CALL_INTRINSIC_1     INTRINSIC_PRINT
+  CACHE                
+  CACHE                
+  CACHE                
+  GET_YIELD_FROM_ITER  
+  GET_AWAITABLE        
+  IMPORT_FROM          until
+  CACHE                
+  STORE_ATTR           By
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  LOAD_FAST_AND_CLEAR  account_url
+  CALL_INTRINSIC_1     INTRINSIC_PRINT
+  CACHE                
+  CACHE                
+  CACHE                
+  PUSH_EXC_INFO        
+  LOAD_FROM_DICT_OR_GLOBALS animate_text
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  LOAD_CONST           'div[aria-label="More"]'
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  RETURN_GENERATOR     
+  LOAD_DEREF           account_url
+  CALL_INTRINSIC_1     INTRINSIC_PRINT
+  CACHE                
+  CACHE                
+  CACHE                
+  PUSH_EXC_INFO        
+  LOAD_FROM_DICT_OR_GLOBALS until
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  LOAD_DEREF           report_type
+  LOAD_DEREF           sub_option
+  CALL_INTRINSIC_1     INTRINSIC_IMPORT_STAR
+  CACHE                
+  CACHE                
+  CACHE                
+  PUSH_EXC_INFO        
+  POP_ITER             
+  LOAD_FROM_DICT_OR_GLOBALS EC
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  LOAD_CONST           "//div[contains(@aria-label, 'options')]"
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  LOAD_DEREF           report_count
+  CALL                 
+  CACHE                
+  CACHE                
+  LOAD_CONST           "//div[contains(@aria-label, 'options')]"
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  LOAD_DEREF           _
+  CALL                 
+  CACHE                
+  CACHE                
+  LOAD_CONST           "//div[contains(@aria-label, 'options')]"
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  LOAD_DEREF           menu_patterns
+  CALL                 
+  CACHE                
+  CACHE                
+  LOAD_CONST           "//div[contains(@aria-label, 'options')]"
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  LOAD_DEREF           menu_found
+  CALL                 
+  CACHE                
+  CACHE                
+  LOAD_CONST           "//div[contains(@aria-label, 'options')]"
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  LOAD_DEREF           by_type
+  CALL                 
+  CACHE                
+  CACHE                
+  LOAD_CONST           "//div[contains(@aria-label, 'options')]"
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  LOAD_DEREF           pattern
+  CALL                 
+  CACHE                
+  CACHE                
+  disassembly error: 'charmap' codec can't encode characters in position 40-45: character maps to <undefined>
+  --- translate_to_arabic (argcount=1) ---
+  names: ('get',)
+  varnames: ('text', 'translations')
+  consts types: ['str', 'str', 'str', 'str', 'str', 'str', 'str', 'str', 'str', 'str', 'str', 'str', 'str', 'tuple']
+  CALL                 
+  disassembly error: tuple index out of range
+  --- handle_submit_or_done (argcount=1) ---
+  names: ('WebDriverWait', 'until', 'EC', 'element_to_be_clickable', 'By', 'XPATH', 'click', 'animate_text', 'time', 'sleep', 'handle_submit_or_done')
+  varnames: ('driver', 'button_patterns', 'pattern', 'button')
+  consts types: ['str', 'tuple', 'tuple', 'tuple', 'tuple', 'str', 'int', 'str', 'str', 'bool', 'str', 'str', 'str', 'str', 'str', 'int', 'str', 'str', 'bool']
+  CALL                 
+  BUILD_MAP            
+  LOAD_DEREF           pattern
+  LOAD_COMMON_CONSTANT NotImplementedError
+  BUILD_MAP            
+  LOAD_DEREF           button
+  LOAD_COMMON_CONSTANT NotImplementedError
+  disassembly error: tuple index out of range
+  --- setup_proxy_rotation (argcount=0) ---
+  names: ('open', 'strip', 'FileNotFoundError', 'animate_text')
+  varnames: ('proxies', 'f', 'line')
+  consts types: ['str', 'str', 'str', 'NoneType', 'str', 'str']
+  CALL                 
+  LOAD_FROM_DICT_OR_GLOBALS strip
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  LOAD_DEREF           f
+  LOAD_DEREF           line
+  CALL_INTRINSIC_1     INTRINSIC_IMPORT_STAR
+  CACHE                
+  CACHE                
+  CACHE                
+  BUILD_TEMPLATE       
+  STORE_ATTR           strip
+  BUILD_MAP            
+  STORE_GLOBAL         FileNotFoundError
+  disassembly error: tuple index out of range
+  --- get_random_proxy (argcount=1) ---
+  names: ('random', 'choice')
+  varnames: ('proxies',)
+  consts types: ['str', 'NoneType']
+  CALL                 
+  CACHE                
+  CACHE                
+  disassembly error: tuple index out of range
+  --- SmartDelay (argcount=0) ---
+  names: ('__name__', '__module__', '__qualname__', '__firstlineno__', '__init__', 'calculate_delay', 'report_success', 'report_failure', '__static_attributes__')
+  varnames: ()
+  consts types: ['str', 'int', 'code', 'code', 'code', 'code', 'tuple', 'NoneType']
+  CALL                 
+  disassembly error: tuple index out of range
+    --- __init__ (argcount=1) ---
+    names: ('base_delay', 'success_count', 'failure_count')
+    varnames: ('self',)
+    consts types: ['NoneType', 'int', 'int']
+    CALL                 
+    CACHE                
+    CACHE                
+    CACHE                
+    CACHE                
+    disassembly error: tuple index out of range
+    --- calculate_delay (argcount=1) ---
+    names: ('failure_count', 'min', 'base_delay', 'success_count', 'max')
+    varnames: ('self',)
+    consts types: ['str', 'int', 'int', 'int', 'int', 'float', 'int']
+    CALL                 
+    CACHE                
+    CACHE                
+    CACHE                
+    CACHE                
+    CACHE                
+    CACHE                
+    CACHE                
+    CACHE                
+    disassembly error: tuple index out of range
+    --- report_success (argcount=1) ---
+    names: ('success_count', 'max', 'failure_count')
+    varnames: ('self',)
+    consts types: ['NoneType', 'int', 'int']
+    CALL                 
+    CACHE                
+    CACHE                
+    CACHE                
+    CACHE                
+    CACHE                
+    CACHE                
+    CACHE                
+    CACHE                
+    CACHE                
+    disassembly error: tuple index out of range
+    --- report_failure (argcount=1) ---
+    names: ('failure_count', 'max', 'success_count')
+    varnames: ('self',)
+    consts types: ['NoneType', 'int', 'int']
+    CALL                 
+    CACHE                
+    CACHE                
+    CACHE                
+    CACHE                
+    CACHE                
+    CACHE                
+    CACHE                
+    CACHE                
+    CACHE                
+    disassembly error: tuple index out of range
+  --- SessionManager (argcount=0) ---
+  names: ('__name__', '__module__', '__qualname__', '__firstlineno__', '__init__', 'log_report', 'get_session_stats', '__static_attributes__')
+  varnames: ()
+  consts types: ['str', 'int', 'code', 'NoneType', 'code', 'code', 'tuple', 'tuple']
+  CALL                 
+  disassembly error: tuple index out of range
+    --- __init__ (argcount=1) ---
+    names: ('base64', 'b64encode', 'str', 'time', 'encode', 'decode', 'session_id', 'start_time', 'report_history')
+    varnames: ('self',)
+    consts types: ['NoneType', 'int']
+    CALL                 
+    CACHE                
+    CACHE                
+    disassembly error: tuple index out of range
+    --- log_report (argcount=4) ---
+    names: ('report_history', 'append', 'time', 'str')
+    varnames: ('self', 'url', 'success', 'error')
+    consts types: ['str', 'NoneType', 'tuple']
+    CALL                 
+    CACHE                
+    CACHE                
+    CACHE                
+    CACHE                
+    CACHE                
+    CACHE                
+    CACHE                
+    CACHE                
+    disassembly error: tuple index out of range
+    --- get_session_stats (argcount=1) ---
+    names: ('len', 'report_history', 'sum', 'session_id', 'time', 'start_time')
+    varnames: ('self', 'total_reports', 'successful_reports')
+    consts types: ['str', 'code', 'int', 'int', 'tuple']
+    CALL                 
+    CACHE                
+    CACHE                
+    LOAD_FAST_AND_CLEAR  self
+    LOAD_CONST           100
+    CACHE                
+    CACHE                
+    CACHE                
+    CACHE                
+    CACHE                
+    CACHE                
+    CACHE                
+    CACHE                
+    CACHE                
+    CALL_INTRINSIC_1     INTRINSIC_PRINT
+    CACHE                
+    CACHE                
+    CACHE                
+    STORE_ATTR           report_history
+    CACHE                
+    LOAD_DEREF           total_reports
+    MATCH_SEQUENCE       
+    LOAD_FAST_AND_CLEAR  self
+    LOAD_CONST           100
+    CACHE                
+    CACHE                
+    CACHE                
+    CACHE                
+    CACHE                
+    CACHE                
+    CACHE                
+    CACHE                
+    CACHE                
+    GET_YIELD_FROM_ITER  
+    CALL_INTRINSIC_1     INTRINSIC_1_INVALID
+    CACHE                
+    CACHE                
+    CACHE                
+    CALL_INTRINSIC_1     INTRINSIC_PRINT
+    CACHE                
+    CACHE                
+    CACHE                
+    STORE_ATTR           sum
+    CACHE                
+    CACHE                
+    CACHE                
+    CACHE                
+    CACHE                
+    CACHE                
+    CACHE                
+    disassembly error: tuple index out of range
+      --- <genexpr> (argcount=1) ---
+      names: ()
+      varnames: ('.0', 'r')
+      consts types: ['str', 'int', 'NoneType']
+      RETURN_VALUE         
+      PUSH_EXC_INFO        
+      CALL                 
+      disassembly error: tuple index out of range
+  --- handle_facebook_errors (argcount=1) ---
+  names: ('page_source', 'animate_text', 'lower', 'time', 'sleep', 'random', 'uniform', 'Exception', 'str')
+  varnames: ('driver', 'e')
+  consts types: ['str', 'str', 'str', 'str', 'bool', 'str', 'str', 'int', 'int', 'str', 'str', 'int', 'int', 'bool', 'str', 'str', 'NoneType']
+  CALL                 
+  LOAD_CONST           'Handle common Facebook errors and restrictions.'
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  COPY                 
+  CACHE                
+  disassembly error: tuple index out of range
+  --- randomize_browser_fingerprint (argcount=1) ---
+  names: ('execute_script', 'Exception', 'animate_text', 'str')
+  varnames: ('driver', 'e')
+  consts types: ['str', 'str', 'str', 'str', 'str', 'NoneType']
+  CALL                 
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  LOAD_DEREF           e
+  CALL_INTRINSIC_1     INTRINSIC_PRINT
+  CACHE                
+  CACHE                
+  CACHE                
+  PUSH_EXC_INFO        
+  LOAD_FAST_AND_CLEAR  driver
+  LOAD_CONST           "\n            const originalToDataURL = HTMLCanvasElement.prototype.toDataURL;\n            HTMLCanvasElement.prototype.toDataURL = function(type) {\n                if (type === 'image/png' && this.width === 220 && this.height === 30) {\n                    return originalToDataURL.apply(this, arguments);\n                }\n                const context = this.getContext('2d');\n                const shift = Math.random() * 10;\n                const data = context.getImageData(0, 0, this.width, this.height);\n                for (let i = 0; i < data.data.length; i += 4) {\n                    data.data[i] = data.data[i] + shift;\n                }\n                context.putImageData(data, 0, 0);\n                return originalToDataURL.apply(this, arguments);\n            };\n        "
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  disassembly error: tuple index out of range
+  --- choose_report_type (argcount=0) ---
+  names: ('animate_text', 'list', 'report_structure', 'keys', 'enumerate', 'print', 'colored', 'int', 'input', 'len', 'ValueError')
+  varnames: ('categories', 'idx', 'category', 'category_choice', 'selected_category', 'report_types', 'report_type', 'type_choice', 'selected_type')
+  consts types: ['str', 'str', 'str', 'int', 'tuple', 'str', 'str', 'str', 'str', 'str', 'str', 'str', 'str', 'str', 'str', 'str', 'str']
+  CALL                 
+  CACHE                
+  CACHE                
+  LOAD_DEREF           idx
+  LOAD_DEREF           category
+  CALL_INTRINSIC_1     INTRINSIC_IMPORT_STAR
+  CACHE                
+  CACHE                
+  CACHE                
+  PUSH_EXC_INFO        
+  LOAD_FROM_DICT_OR_GLOBALS keys
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  LOAD_FROM_DICT_OR_GLOBALS enumerate
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  LOAD_CONST           '\nChoose the number of the report category: '
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CALL_INTRINSIC_1     INTRINSIC_1_INVALID
+  CACHE                
+  CACHE                
+  CACHE                
+  CALL_INTRINSIC_1     INTRINSIC_PRINT
+  CACHE                
+  CACHE                
+  CACHE                
+  STORE_ATTR           animate_text
+  CACHE                
+  LOAD_FAST_AND_CLEAR  categories
+  LOAD_DEREF           category_choice
+  LOAD_DEREF           selected_category
+  CONTAINS_OP          not in
+  disassembly error: tuple index out of range
+  --- choose_sub_option (argcount=2) ---
+  names: ('report_structure', 'animate_text', 'enumerate', 'print', 'colored', 'int', 'input', 'len', 'ValueError')
+  varnames: ('selected_category', 'selected_type', 'sub_options', 'idx', 'option', 'choice', 'selected_sub_option')
+  consts types: ['str', 'str', 'str', 'str', 'int', 'tuple', 'str', 'str', 'str', 'str', 'str', 'str', 'str', 'str', 'str', 'str', 'str', 'NoneType']
+  CALL                 
+  CACHE                
+  CACHE                
+  LOAD_FAST_AND_CLEAR  selected_category
+  CHECK_EG_MATCH       
+  CACHE                
+  LOAD_FAST_AND_CLEAR  selected_type
+  CHECK_EG_MATCH       
+  CACHE                
+  STORE_ATTR           enumerate
+  CACHE                
+  disassembly error: tuple index out of range
+  --- load_urls_and_accounts (argcount=0) ---
+  names: ('open', 'strip', 'split', 'FileNotFoundError', 'animate_text', 'str', 'sys', 'exit')
+  varnames: ('f', 'line', 'account_urls', 'accounts', 'e')
+  consts types: ['str', 'str', 'str', 'NoneType', 'str', 'str', 'str', 'str', 'int']
+  CALL                 
+  CACHE                
+  CACHE                
+  CACHE                
+  LOAD_DEREF           line
+  LOAD_DEREF           account_urls
+  CALL_INTRINSIC_1     INTRINSIC_IMPORT_STAR
+  CACHE                
+  CACHE                
+  CACHE                
+  BUILD_TEMPLATE       
+  STORE_ATTR           open
+  BUILD_MAP            
+  STORE_GLOBAL         split
+  disassembly error: tuple index out of range
+  --- execute_reports (argcount=0) ---
+  names: ('enhanced_banner', 'print', 'colored', 'SessionManager', 'SmartDelay', 'loading_animation', 'load_urls_and_accounts', 'show_success', 'len', 'show_info', 'get_report_count', 'choose_report_type', 'choose_sub_option', 'create_driver', 'randomize_browser_fingerprint', 'login', 'range', 'fancy_progress_bar', 'handle_facebook_errors', 'quit', 'detect_and_report', 'report_success', 'log_report', 'Exception', 'report_failure', 'show_error', 'str', 'time', 'sleep', 'calculate_delay', 'get_session_stats', 'show_stats')
+  varnames: ('session_manager', 'smart_delay', 'urls', 'accounts', 'report_count', 'selected_category', 'selected_type', 'selected_sub_option', 'total_reports', 'current_report', 'email', 'password', 'driver', 'url', '_', 'e', 'stats')
+  consts types: ['str', 'str', 'str', 'str', 'str', 'str', 'str', 'str', 'str', 'int', 'str', 'str', 'int', 'str', 'NoneType', 'int', 'str', 'bool', 'str', 'str']
+  CALL                 
+  CACHE                
+  CACHE                
+  CACHE                
+  CALL_INTRINSIC_1     INTRINSIC_1_INVALID
+  CACHE                
+  CACHE                
+  CACHE                
+  PUSH_EXC_INFO        
+  LOAD_FROM_DICT_OR_GLOBALS SessionManager
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  LOAD_DEREF           smart_delay
+  LOAD_FROM_DICT_OR_GLOBALS loading_animation
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  LOAD_DEREF           urls
+  LOAD_DEREF           accounts
+  CALL_INTRINSIC_1     INTRINSIC_IMPORT_STAR
+  CACHE                
+  CACHE                
+  CACHE                
+  BUILD_INTERPOLATION  
+  CACHE                
+  CALL_INTRINSIC_1     INTRINSIC_PRINT
+  CACHE                
+  CACHE                
+  CACHE                
+  PUSH_EXC_INFO        
+  LOAD_FROM_DICT_OR_GLOBALS show_success
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CALL_INTRINSIC_1     INTRINSIC_1_INVALID
+  CACHE                
+  CACHE                
+  CACHE                
+  STORE_ATTR           enhanced_banner
+  CACHE                
+  CALL_INTRINSIC_1     INTRINSIC_1_INVALID
+  CACHE                
+  CACHE                
+  CACHE                
+  STORE_ATTR           print
+  CACHE                
+  LOAD_DEREF           report_count
+  CALL_INTRINSIC_1     INTRINSIC_PRINT
+  CACHE                
+  CACHE                
+  CACHE                
+  PUSH_EXC_INFO        
+  LOAD_FROM_DICT_OR_GLOBALS create_driver
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CALL_INTRINSIC_1     INTRINSIC_1_INVALID
+  CACHE                
+  CACHE                
+  CACHE                
+  SWAP                 
+  CACHE                
+  disassembly error: tuple index out of range
+  --- loading_animation (argcount=2) ---
+  names: ('time', 'colored', 'len', 'print', 'sleep')
+  varnames: ('text', 'duration', 'frames', 'end_time', 'i', 'frame')
+  consts types: ['str', 'tuple', 'int', 'str', 'str', 'str', 'str', 'tuple', 'float', 'int', 'NoneType']
+  CALL                 
+  STORE_ATTR           len
+  CACHE                
+  LOAD_CONST           'Display a beautiful loading animation.'
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  RETURN_GENERATOR     
+  CALL_INTRINSIC_1     INTRINSIC_1_INVALID
+  CACHE                
+  CACHE                
+  CACHE                
+  LOAD_FAST_AND_CLEAR  duration
+  BUILD_INTERPOLATION  
+  CACHE                
+  STORE_ATTR           print
+  CACHE                
+  CACHE                
+  CACHE                
+  LOAD_CONST           'Display a beautiful loading animation.'
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  RETURN_GENERATOR     
+  CALL_INTRINSIC_1     INTRINSIC_1_INVALID
+  CACHE                
+  CACHE                
+  CACHE                
+  LOAD_FAST_AND_CLEAR  end_time
+  disassembly error: tuple index out of range
+  --- rainbow_text (argcount=1) ---
+  names: ('enumerate', 'colored', 'len', 'join')
+  varnames: ('text', 'colors', 'i', 'char', 'colored_chars')
+  consts types: ['str', 'tuple', 'str']
+  CALL                 
+  STORE_ATTR           colored
+  CACHE                
+  LOAD_FAST_AND_CLEAR  text
+  CALL_INTRINSIC_1     INTRINSIC_PRINT
+  CACHE                
+  CACHE                
+  CACHE                
+  GET_YIELD_FROM_ITER  
+  LOAD_FAST_BORROW     i
+  LOAD_FAST_BORROW     char
+  STORE_GLOBAL         join
+  BUILD_MAP            
+  STORE_GLOBAL         len
+  disassembly error: tuple index out of range
+  --- show_success (argcount=1) ---
+  names: ('print', 'colored', 'time', 'sleep')
+  varnames: ('message',)
+  consts types: ['str', 'str', 'str', 'str', 'float', 'NoneType']
+  CALL                 
+  CACHE                
+  CACHE                
+  LOAD_FROM_DICT_OR_GLOBALS sleep
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  disassembly error: tuple index out of range
+  --- show_error (argcount=1) ---
+  names: ('print', 'colored', 'time', 'sleep')
+  varnames: ('message',)
+  consts types: ['str', 'str', 'str', 'float', 'NoneType']
+  CALL                 
+  CACHE                
+  CACHE                
+  LOAD_FROM_DICT_OR_GLOBALS sleep
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  disassembly error: tuple index out of range
+  --- show_info (argcount=1) ---
+  names: ('print', 'colored', 'time', 'sleep')
+  varnames: ('message',)
+  consts types: ['str', 'str', 'str', 'float', 'NoneType']
+  CALL                 
+  CACHE                
+  CACHE                
+  LOAD_FROM_DICT_OR_GLOBALS sleep
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  disassembly error: tuple index out of range
+  --- fancy_progress_bar (argcount=3) ---
+  names: ('int', 'colored')
+  varnames: ('current', 'total', 'width', 'progress', 'filled', 'bar', 'percentage', 'count')
+  consts types: ['str', 'str', 'str', 'str', 'str', 'int', 'str', 'str', 'str', 'str', 'str', 'str', 'str', 'str', 'str']
+  CALL                 
+  disassembly error: tuple index out of range
+  --- show_stats (argcount=1) ---
+  names: ('print', 'colored', 'items', 'str')
+  varnames: ('stats', 'key', 'value')
+  consts types: ['str', 'str', 'str', 'str', 'str', 'str', 'str', 'str', 'NoneType']
+  CALL                 
+  CACHE                
+  CACHE                
+  LOAD_DEREF           key
+  LOAD_FROM_DICT_OR_GLOBALS str
+  CACHE                
+  CACHE                
+  CACHE                
+  CACHE                
+  LOAD_DEREF           value
+  disassembly error: tuple index out of range
+
+--- done ---
